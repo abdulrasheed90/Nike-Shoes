@@ -1,0 +1,151 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 1280px;
+  height: calc(100vh - 72px);
+  padding: 0 16px;
+  gap: 40px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  flex: 1;
+}
+
+.hero h1 {
+  font-weight: 800;
+  font-size: 105px;
+  line-height: 100px;
+}
+
+.hero p {
+  font-weight: 600;
+  color: var(--gray);
+  max-width: 400px;
+}
+
+.hero-btn {
+  display: flex;
+  gap: 40px;
+}
+
+.hero-btn button {
+  font-size: 24px;
+  padding: 10px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  background: transparent;
+  color: var(--gray);
+  border: 1px solid gray;
+}
+
+.shopping p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.brand-icons {
+  display: flex;
+  gap: 16px;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* Tablet (≤ 1024px) */
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+    padding: 40px 20px;
+    gap: 32px;
+  }
+
+  .hero h1 {
+    font-size: 64px;
+    line-height: 70px;
+  }
+
+  .hero p {
+    max-width: 100%;
+    font-size: 18px;
+    margin: 0 auto;
+  }
+
+  .hero-btn {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .hero-btn button {
+    font-size: 20px;
+    padding: 8px 20px;
+  }
+
+  .brand-icons {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    max-width: 400px;
+  }
+}
+
+/* Mobile (≤ 600px) */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 40px;
+    line-height: 46px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero-btn {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .hero-btn button {
+    width: 100%;
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .shopping p {
+    font-size: 12px;
+  }
+
+  .brand-icons {
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .brand-icons img {
+    width: 70px;
+    height: auto;
+  }
+
+  .hero-image img {
+    max-width: 300px;
+  }
+}

@@ -1,0 +1,117 @@
+:root {
+  --red: #d01c28;
+  --gray: #2e2e2e;
+}
+
+body {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
+  height: 72px;
+  padding: 0 16px; /* small screens ke liye thoda gap */
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+  font-weight: 500;
+}
+
+nav ul li {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+nav ul li:hover {
+  color: var(--red);
+}
+
+button {
+  all: unset;
+  padding: 6px 16px;
+  background: var(--red);
+  height: 32px;
+  color: white;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #b01822;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* Tablet (≤ 768px) */
+@media (max-width: 768px) {
+  nav {
+    height: auto;
+    flex-direction: column;
+    align-items: flex-end;
+    padding: 16px;
+    
+  }
+
+  .logo {
+    align-self: center;
+  }
+
+  nav ul {
+    gap: 12px;
+    width: 100%;
+    margin: 0;
+  }
+
+  nav ul li {
+    padding: 8px 0;
+    width: 100%;
+    border-bottom: 1px solid #eee;
+  }
+
+  nav button {
+    margin-left: 200px;
+    width: 300px;
+    text-align: center;
+    margin-top: 12px;
+  }
+}
+
+/* Mobile (≤ 480px) */
+@media (max-width: 480px) {
+  nav {
+    padding: 12px;
+  }
+
+  .logo img {
+    height: 32px;
+  }
+
+  nav ul {
+    gap: 8px;
+  }
+
+  nav button {
+    margin-left: 32px;
+    padding: 8px;
+    font-size: 14px;
+  }
+}
